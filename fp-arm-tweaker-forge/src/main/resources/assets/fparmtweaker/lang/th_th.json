@@ -1,0 +1,12 @@
+{
+	"key.fparmtweaker.x_minus": "แขน: ขยับซ้าย (กดค้าง)",
+	"key.fparmtweaker.x_plus": "แขน: ขยับขวา (กดค้าง)",
+	"key.fparmtweaker.y_plus": "แขน: ขยับขึ้น (กดค้าง)",
+	"key.fparmtweaker.y_minus": "แขน: ขยับลง (กดค้าง)",
+	"key.fparmtweaker.z_plus": "แขน: ขยับเข้าใกล้ตา (กดค้าง)",
+	"key.fparmtweaker.z_minus": "แขน: ขยับห่างจากตา (กดค้าง)",
+	"key.fparmtweaker.scale_up": "แขน: ใหญ่ขึ้น (กดค้าง)",
+	"key.fparmtweaker.scale_down": "แขน: เล็กลง (กดค้าง)",
+	"key.fparmtweaker.reset": "แขน: รีเซ็ตค่าเริ่มต้น",
+	"key.fparmtweaker.toggle": "แขน: เปิด/ปิดมอด"
+}

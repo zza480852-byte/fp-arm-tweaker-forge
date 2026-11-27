@@ -1,0 +1,12 @@
+{
+	"key.fparmtweaker.x_minus": "Arm: move left (hold)",
+	"key.fparmtweaker.x_plus": "Arm: move right (hold)",
+	"key.fparmtweaker.y_plus": "Arm: move up (hold)",
+	"key.fparmtweaker.y_minus": "Arm: move down (hold)",
+	"key.fparmtweaker.z_plus": "Arm: move toward eye (hold)",
+	"key.fparmtweaker.z_minus": "Arm: move away from eye (hold)",
+	"key.fparmtweaker.scale_up": "Arm: bigger (hold)",
+	"key.fparmtweaker.scale_down": "Arm: smaller (hold)",
+	"key.fparmtweaker.reset": "Arm: reset to defaults",
+	"key.fparmtweaker.toggle": "Arm: toggle mod on/off"
+}

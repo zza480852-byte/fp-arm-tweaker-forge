@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="MIT"
+clientSideOnly=true
+
+[[mods]]
+modId="fparmtweaker"
+version="1.0.0"
+displayName="First Person Arm Tweaker"
+authors="You"
+description='''Shrink the first-person arm and move it on the X/Y/Z axes.
+Adjust live with keybinds (Options > Controls > Miscellaneous).
+Uses Forge's RenderHandEvent, so it stacks with other animation mods.'''
+
+[[dependencies.fparmtweaker]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.fparmtweaker]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[26.3,26.4)"
+    ordering="NONE"
+    side="CLIENT"

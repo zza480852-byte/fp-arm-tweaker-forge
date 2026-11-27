@@ -1,0 +1,39 @@
+plugins {
+    id 'java'
+    id 'idea'
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '[7.0.17,8)'
+}
+
+version = '1.0.0'
+group = 'dev.fparmtweaker'
+base.archivesName = 'fp-arm-tweaker'
+
+// Minecraft 26.1+ ใช้ Java 25
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+minecraft {
+    runs {
+        configureEach {
+            workingDir = layout.projectDirectory.dir('run')
+        }
+
+        register('client')
+    }
+}
+
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+    mavenCentral()
+}
+
+dependencies {
+    // ตรวจเวอร์ชัน Forge ล่าสุดของ 26.3 ได้ที่ https://files.minecraftforge.net
+    implementation minecraft.dependency('net.minecraftforge:forge:26.3-66.1.8')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
